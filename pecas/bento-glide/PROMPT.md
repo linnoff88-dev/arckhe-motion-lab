@@ -11,7 +11,7 @@ de projeto, Eventos e lives, Buscas, Comunidade VIP, ARCKHÉ AI, Vídeos, Kits).
 se ajusta ao tamanho dele, e o bloco acorda com uma mini-animação que conta o que ele oferece.
 
 Aparência:
-- Fundo da página #0b0b0d com um brilho radial âmbar muito fraco (rgba(226,162,59,.07)) no canto
+- Fundo da página #0b0b0d com um brilho radial âmbar muito fraco (rgba(124, 58, 237,.07)) no canto
   superior esquerdo. Blocos em #111114, borda 1px rgba(243,239,231,.07), raio 18px.
 - Texto #f3efe7; texto secundário #f3efe7 a 62% de opacidade. Acento âmbar #6C67BD.
   Sky #697B93 SÓ no link "ARCKHÉ AI" do cabeçalho.

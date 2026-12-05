@@ -491,7 +491,7 @@
   function drawDust() {
     for (const p of S.dust) {
       const a = 0.45 * (1 - p.t / 0.4);
-      ctx.fillStyle = `rgba(226,162,59,${a.toFixed(3)})`;
+      ctx.fillStyle = `rgba(124, 58, 237,${a.toFixed(3)})`;
       ctx.beginPath(); ctx.arc(p.x, p.y, 1.6 + p.t * 5, 0, 6.283); ctx.fill();
     }
   }
@@ -503,11 +503,11 @@
     ctx.globalAlpha = S.ghostFade;
     for (const r of S.ripples) {
       const k = r / 0.5;
-      ctx.strokeStyle = `rgba(226,162,59,${(0.7 * (1 - k)).toFixed(3)})`; ctx.lineWidth = 1.6;
+      ctx.strokeStyle = `rgba(124, 58, 237,${(0.7 * (1 - k)).toFixed(3)})`; ctx.lineWidth = 1.6;
       ctx.beginPath(); ctx.arc(gx, gy, 9 + 36 * k, 0, 6.283); ctx.stroke();
     }
     const idle = 0.5 + 0.5 * Math.sin(S.t * (6.283 / 1.2));
-    ctx.strokeStyle = `rgba(226,162,59,${(0.25 + 0.25 * idle).toFixed(3)})`; ctx.lineWidth = 1;
+    ctx.strokeStyle = `rgba(124, 58, 237,${(0.25 + 0.25 * idle).toFixed(3)})`; ctx.lineWidth = 1;
     ctx.beginPath(); ctx.arc(gx, gy, 13 + idle * 3, 0, 6.283); ctx.stroke();
     const p = S.ghostPress;
     const sc = 0.82 + 0.18 * p;

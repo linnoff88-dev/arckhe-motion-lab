@@ -39,9 +39,9 @@ Aparência:
     .08em, #9a958c). Item de 52 px: ladrilho 30 px raio 8 com ícone (cursos âmbar sobre âmbar 14 %,
     guias #f3efe7 sobre 6 %, eventos #c9c3b8 sobre 5 %), título Inter 14/600, descrição Inter 12 #9a958c, metadado mono 11 à
     direita (ex.: "18 aulas", "PT·EN·ES", "qui 20h"); o item selecionado troca o metadado por um chip "↵".
-  - Realce: UM retângulo rgba(226,162,59,.10), raio 10 px, com barra âmbar de 2 px à esquerda, que
+  - Realce: UM retângulo rgba(124, 58, 237,.10), raio 10 px, com barra âmbar de 2 px à esquerda, que
     desliza por baixo dos itens até o selecionado.
-  - Letras que casaram com a busca: <mark> âmbar #6C67BD, peso 600, fundo rgba(226,162,59,.14), raio 3 px.
+  - Letras que casaram com a busca: <mark> âmbar #6C67BD, peso 600, fundo rgba(124, 58, 237,.14), raio 3 px.
   - Rodapé 38 px: "↑↓ navegar · ↵ abrir · esc fechar" (mono 11 #9a958c) e o link "ARCKHÉ AI" em sky.
   - Sem resultado: "Nada encontrado para “x”" centrado, no mesmo espaço da lista.
   - Foco no campo: a borda inferior do cabeçalho fica âmbar a 60 %.
