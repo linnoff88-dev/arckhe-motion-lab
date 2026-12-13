@@ -41,7 +41,7 @@ Cada pieza tiene `index.html` y `PROMPT.md`, y acepta `?demo=1` (demostración c
 
 | Pieza | Enlace |
 |---|---|
-| Pie de página ARCKHÉ AI con física | [`pecas/rodape-arckhe/`](pecas/rodape-arckhe/index.html) |
+| Pie de página ARCKHÉ AI con física | [`pecas/rodape-arckhe/`](https://linnoff88-dev.github.io/arckhe-motion-lab/) |
 | Pie de página cortina | [`pecas/rodape-cortina/`](pecas/rodape-cortina/index.html) |
 | Pie de página flor | [`pecas/rodape-flor/`](pecas/rodape-flor/index.html) |
 | Pie de página mapa | [`pecas/rodape-mapa/`](pecas/rodape-mapa/index.html) |

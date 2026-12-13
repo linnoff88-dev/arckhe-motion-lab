@@ -41,7 +41,7 @@ Each piece has `index.html` and `PROMPT.md`, and accepts `?demo=1` (continuous d
 
 | Piece | Link |
 |---|---|
-| ARCKHÉ AI footer with physics | [`pecas/rodape-arckhe/`](pecas/rodape-arckhe/index.html) |
+| ARCKHÉ AI footer with physics | [`pecas/rodape-arckhe/`](https://linnoff88-dev.github.io/arckhe-motion-lab/) |
 | Curtain footer | [`pecas/rodape-cortina/`](pecas/rodape-cortina/index.html) |
 | Flower footer | [`pecas/rodape-flor/`](pecas/rodape-flor/index.html) |
 | Map footer | [`pecas/rodape-mapa/`](pecas/rodape-mapa/index.html) |
