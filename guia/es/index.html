@@ -1,25 +1,26 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>INEMA Motion Lab — animaciones de sitio con un prompt</title>
-<meta name="description" content="Plantilla de prompt para animaciones de sitio, 20 piezas interactivas listas en el estilo INEMA (búsqueda, menús, pies de página, galerías, botones, 404 jugable, pantalla de carga y más), cada una con Rayos X y ?motion=off y videos cortos de cada una. Abierto y gratuito.">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/inema-motion-lab/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/inema-motion-lab/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/inema-motion-lab/guia/es/">
+<title>ARCKHÉ AI Motion Lab — animaciones de sitio con un prompt</title>
+<meta name="description" content="Plantilla de prompt para animaciones de sitio, 20 piezas interactivas listas en el estilo ARCKHÉ AI (búsqueda, menús, pies de página, galerías, botones, 404 jugable, pantalla de carga y más), cada una con Rayos X y ?motion=off y videos cortos de cada una. Abierto y gratuito.">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-motion-lab/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-motion-lab/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-motion-lab/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -39,8 +40,8 @@
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .inema:hover{filter:brightness(1.15)}
+  nav .arckhe{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .arckhe:hover{filter:brightness(1.15)}
   nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .pro:hover{filter:brightness(1.15)}
   nav .clubpro{display:inline-flex;align-items:center;gap:6px}
@@ -50,7 +51,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -84,7 +85,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .phase{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
@@ -123,9 +124,7 @@
   <a class="brand" href="#top"><span class="emoji">✨</span> Motion Lab</a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://arckhe" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <div class="links">
     <a class="sec" href="#oque">Qué es</a>
@@ -135,7 +134,7 @@
     <a class="sec" href="#roadmap">Lo que sigue</a>
     <span class="lang"><a href="../">PT</a><a href="../en/">EN</a><a class="on" href="./">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">🌙</button>
-    <a class="btn" href="https://github.com/inematds/inema-motion-lab" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-motion-lab" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -145,19 +144,19 @@
     <div>
       <span class="chip">Animación de sitio con IA · abierto y gratuito</span>
       <h1>Animaciones de sitio que salen <span class="amb">listas</span> de un prompt</h1>
-      <p class="lead">Una plantilla de prompt, veinte piezas interactivas en el estilo INEMA y un video corto de cada una. Todas tienen Rayos X (?motion=xray etiqueta lo que se mueve) y ?motion=off. Copia, adapta y usa.</p>
+      <p class="lead">Una plantilla de prompt, veinte piezas interactivas en el estilo ARCKHÉ AI y un video corto de cada una. Todas tienen Rayos X (?motion=xray etiqueta lo que se mueve) y ?motion=off. Copia, adapta y usa.</p>
       <div class="cta">
         <a class="btn" href="#pecas">Ver las piezas</a>
-        <a class="btn ghost" href="https://github.com/inematds/inema-motion-lab" target="_blank" rel="noopener">Ver en GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-motion-lab" target="_blank" rel="noopener">Ver en GitHub</a>
       </div>
     </div>
-    <figure><img src="../assets/banner-es.jpg" alt="Banner de INEMA Motion Lab: animaciones de sitio con un prompt"></figure>
+    <figure><img src="../assets/banner-es.jpg" alt="Banner de ARCKHÉ AI Motion Lab: animaciones de sitio con un prompt"></figure>
   </div>
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
   <span class="chip">En resumen</span>
-  <p>INEMA Motion Lab enseña a pedirle animaciones de sitio a una IA (Claude, Codex u otra) y recibir algo con acabado profesional, no un efecto genérico. Trae una plantilla de prompt en tres partes (apariencia, movimiento y reglas) y veinte ejemplos reales hechos con ella: búsquedas y menús, pies de página, galerías, botones, una página 404 jugable, una pantalla de carga y un botón de tema día/noche. Cada pieza es un único archivo HTML que abres en el navegador y pegas en tu sitio, y viene con el prompt que la generó y un video corto. Cada pieza tiene Rayos X (agrega ?motion=xray a la URL para etiquetar lo que se mueve) y el modo ?motion=off, que deja todo quieto en el estado final. Sirve para quien hace páginas, guías o cursos y quiere movimiento sin depender de una biblioteca pesada.</p>
+  <p>ARCKHÉ AI Motion Lab enseña a pedirle animaciones de sitio a una IA (Claude, Codex u otra) y recibir algo con acabado profesional, no un efecto genérico. Trae una plantilla de prompt en tres partes (apariencia, movimiento y reglas) y veinte ejemplos reales hechos con ella: búsquedas y menús, pies de página, galerías, botones, una página 404 jugable, una pantalla de carga y un botón de tema día/noche. Cada pieza es un único archivo HTML que abres en el navegador y pegas en tu sitio, y viene con el prompt que la generó y un video corto. Cada pieza tiene Rayos X (agrega ?motion=xray a la URL para etiquetar lo que se mueve) y el modo ?motion=off, que deja todo quieto en el estado final. Sirve para quien hace páginas, guías o cursos y quiere movimiento sin depender de una biblioteca pesada.</p>
 </div></section>
 
 <section id="oque"><div class="wrap">
@@ -167,7 +166,7 @@
   <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-es.jpg" alt="Plantilla de prompt, búsqueda ⌘K, cuadrícula bento, 404 jugable, pie de página con física, día y noche" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
     <div class="card"><h3>📐 Plantilla de prompt</h3><p>Apariencia con valores exactos, movimiento en pasos numerados con tiempos en milisegundos y reglas técnicas que evitan los errores más comunes.</p></div>
-    <div class="card"><h3>🧩 20 piezas listas</h3><p>Un archivo HTML cada una, sin build, con los colores y las fuentes de INEMA. Funcionan en el celular, con el teclado y con movimiento reducido. Cada una tiene Rayos X (?motion=xray) y ?motion=off.</p></div>
+    <div class="card"><h3>🧩 20 piezas listas</h3><p>Un archivo HTML cada una, sin build, con los colores y las fuentes de ARCKHÉ AI. Funcionan en el celular, con el teclado y con movimiento reducido. Cada una tiene Rayos X (?motion=xray) y ?motion=off.</p></div>
     <div class="card"><h3>🎬 Videos de 8 segundos</h3><p>Cada pieza tiene un modo demostración con cursor fantasma, grabado en WebM y MP4, listo para usar como imagen de apoyo en videos y publicaciones.</p></div>
   </div>
 </div></section>
@@ -257,14 +256,14 @@
 
   <h3 class="grupo" style="margin:34px 0 22px;font-size:1.25rem;color:var(--amb)">Pies de página</h3>
 
-  <div class="peca" data-peca="rodape-inema">
-    <div class="palco"><video src="../../videos/rodape-inema.mp4" poster="../../videos/rodape-inema.jpg" autoplay muted loop playsinline preload="none" aria-label="Demostración del pie de página con física"></video></div>
+  <div class="peca" data-peca="rodape-arckhe">
+    <div class="palco"><video src="../../videos/rodape-arckhe.mp4" poster="../../videos/rodape-arckhe.jpg" autoplay muted loop playsinline preload="none" aria-label="Demostración del pie de página con física"></video></div>
     <div>
       <span class="chip">06 · Pie de página</span>
-      <h3>Pie de página INEMA con física</h3>
+      <h3>Pie de página ARCKHÉ AI con física</h3>
       <div class="tags"><span>Matter.js</span><span>arrastrar y lanzar</span></div>
       <p>Las letras I N E M A caen una a una y se apilan en el suelo del pie de página. Puedes agarrarlas y lanzarlas; "Ordenar letras" pone todo de vuelta en su lugar.</p>
-      <div class="acoes"><button class="btn vivo">Abrir en vivo</button><a class="btn ghost" href="../../pecas/rodape-inema/" target="_blank" rel="noopener">Pantalla completa</a><a class="btn ghost" href="../../videos/rodape-inema.mp4" download>Descargar video</a></div>
+      <div class="acoes"><button class="btn vivo">Abrir en vivo</button><a class="btn ghost" href="../../pecas/rodape-arckhe/" target="_blank" rel="noopener">Pantalla completa</a><a class="btn ghost" href="../../videos/rodape-arckhe.mp4" download>Descargar video</a></div>
       <details><summary>Ver el prompt (en portugués)</summary><pre class="prompt">cargando…</pre></details>
     </div>
   </div>
@@ -275,7 +274,7 @@
       <span class="chip">07 · Pie de página</span>
       <h3>Pie de página cortina</h3>
       <div class="tags"><span>sin biblioteca</span><span>scroll</span><span>botón magnético</span></div>
-      <p>El pie de página se revela como una cortina: la página clara sube y se encoge, y debajo aparece la marca "inema" naciendo en el horizonte de un planeta, con brillo de amanecer y un botón magnético.</p>
+      <p>El pie de página se revela como una cortina: la página clara sube y se encoge, y debajo aparece la marca "arckhe" naciendo en el horizonte de un planeta, con brillo de amanecer y un botón magnético.</p>
       <div class="acoes"><button class="btn vivo">Abrir en vivo</button><a class="btn ghost" href="../../pecas/rodape-cortina/" target="_blank" rel="noopener">Pantalla completa</a><a class="btn ghost" href="../../videos/rodape-cortina.mp4" download>Descargar video</a></div>
       <details><summary>Ver el prompt (en portugués)</summary><pre class="prompt">cargando…</pre></details>
     </div>
@@ -299,7 +298,7 @@
       <span class="chip">09 · Pie de página</span>
       <h3>Pie de página mapa</h3>
       <div class="tags"><span>sin biblioteca</span><span>hora local real</span><span>3 idiomas</span></div>
-      <p>Tres tarjetas de las comunidades INEMA por idioma, con la hora local real, y un mapa ilustrado donde una capibara camina por las calles hasta el punto elegido.</p>
+      <p>Tres tarjetas de las comunidades ARCKHÉ AI por idioma, con la hora local real, y un mapa ilustrado donde una capibara camina por las calles hasta el punto elegido.</p>
       <div class="acoes"><button class="btn vivo">Abrir en vivo</button><a class="btn ghost" href="../../pecas/rodape-mapa/" target="_blank" rel="noopener">Pantalla completa</a><a class="btn ghost" href="../../videos/rodape-mapa.mp4" download>Descargar video</a></div>
       <details><summary>Ver el prompt (en portugués)</summary><pre class="prompt">cargando…</pre></details>
     </div>
@@ -311,7 +310,7 @@
       <span class="chip">10 · Pie de página</span>
       <h3>Pie de página quiebra</h3>
       <div class="tags"><span>canvas</span><span>juego</span><span>enlaces reales</span></div>
-      <p>El pie de página se convierte en un juego de romper ladrillos. Cada ladrillo es un enlace del ecosistema INEMA; al romperse, la etiqueta vuela a la bandeja y se vuelve un enlace real.</p>
+      <p>El pie de página se convierte en un juego de romper ladrillos. Cada ladrillo es un enlace del ecosistema ARCKHÉ AI; al romperse, la etiqueta vuela a la bandeja y se vuelve un enlace real.</p>
       <div class="acoes"><button class="btn vivo">Abrir en vivo</button><a class="btn ghost" href="../../pecas/rodape-quebra/" target="_blank" rel="noopener">Pantalla completa</a><a class="btn ghost" href="../../videos/rodape-quebra.mp4" download>Descargar video</a></div>
       <details><summary>Ver el prompt (en portugués)</summary><pre class="prompt">cargando…</pre></details>
     </div>
@@ -326,7 +325,7 @@
       <span class="chip">11 · Sección de recursos</span>
       <h3>Cuadrícula bento con marco que se desliza</h3>
       <div class="tags"><span>sin biblioteca</span><span>Tab mueve el marco</span></div>
-      <p>"Lo que hay en INEMA.CLUB" en bloques de distintos tamaños. Un marco ámbar se desliza hasta el bloque bajo el mouse y este despierta con una mini animación propia.</p>
+      <p>"Lo que hay en ARCKHÉ AI" en bloques de distintos tamaños. Un marco ámbar se desliza hasta el bloque bajo el mouse y este despierta con una mini animación propia.</p>
       <div class="acoes"><button class="btn vivo">Abrir en vivo</button><a class="btn ghost" href="../../pecas/bento-glide/" target="_blank" rel="noopener">Pantalla completa</a><a class="btn ghost" href="../../videos/bento-glide.mp4" download>Descargar video</a></div>
       <details><summary>Ver el prompt (en portugués)</summary><pre class="prompt">cargando…</pre></details>
     </div>
@@ -338,7 +337,7 @@
       <span class="chip">12 · Galería</span>
       <h3>Galería giratoria</h3>
       <div class="tags"><span>3D</span><span>arrastrar</span><span>reflejo en el suelo</span></div>
-      <p>Un anillo 3D con 12 proyectos INEMA que gira al arrastrar y se refleja en el suelo. La tarjeta del frente se abre en primer plano.</p>
+      <p>Un anillo 3D con 12 proyectos ARCKHÉ AI que gira al arrastrar y se refleja en el suelo. La tarjeta del frente se abre en primer plano.</p>
       <div class="acoes"><button class="btn vivo">Abrir en vivo</button><a class="btn ghost" href="../../pecas/galeria-giro/" target="_blank" rel="noopener">Pantalla completa</a><a class="btn ghost" href="../../videos/galeria-giro.mp4" download>Descargar video</a></div>
       <details><summary>Ver el prompt (en portugués)</summary><pre class="prompt">cargando…</pre></details>
     </div>
@@ -428,7 +427,7 @@
       <span class="chip">19 · Página de error</span>
       <h3>404 que se vuelve juego</h3>
       <div class="tags"><span>canvas</span><span>espacio / toque</span><span>récord guardado</span></div>
-      <p>"Esta página se escapó." Una capibara corre y salta bugs mientras la persona decide si vuelve a INEMA.CLUB. Empieza en piloto automático; el primer toque le pasa el control.</p>
+      <p>"Esta página se escapó." Una capibara corre y salta bugs mientras la persona decide si vuelve a ARCKHÉ AI. Empieza en piloto automático; el primer toque le pasa el control.</p>
       <div class="acoes"><button class="btn vivo">Abrir en vivo</button><a class="btn ghost" href="../../pecas/404-corre/" target="_blank" rel="noopener">Pantalla completa</a><a class="btn ghost" href="../../videos/404-corre.mp4" download>Descargar video</a></div>
       <details><summary>Ver el prompt (en portugués)</summary><pre class="prompt">cargando…</pre></details>
     </div>
@@ -440,7 +439,7 @@
       <span class="chip">20 · Carga</span>
       <h3>Revela carga</h3>
       <div class="tags"><span>sin biblioteca</span><span>contador 000 a 100</span><span>transición</span></div>
-      <p>La marca INEMA, entera desde el primer cuadro, se llena de ámbar de abajo hacia arriba mientras el contador va de 000 a 100. Al final, todo se convierte en la transición que revela la página de inicio oscura.</p>
+      <p>La marca ARCKHÉ AI, entera desde el primer cuadro, se llena de ámbar de abajo hacia arriba mientras el contador va de 000 a 100. Al final, todo se convierte en la transición que revela la página de inicio oscura.</p>
       <div class="acoes"><button class="btn vivo">Abrir en vivo</button><a class="btn ghost" href="../../pecas/revela-carga/" target="_blank" rel="noopener">Pantalla completa</a><a class="btn ghost" href="../../videos/revela-carga.mp4" download>Descargar video</a></div>
       <details><summary>Ver el prompt (en portugués)</summary><pre class="prompt">cargando…</pre></details>
     </div>
@@ -507,7 +506,7 @@ abrir pecas/dia-noite/index.html</pre></div>
   <div class="step"><div class="b">1</div><div>
     <h3>Descarga el repositorio</h3>
     <p>Todo es estático: piezas, prompts, videos y los dos scripts.</p>
-<pre><span class="k">git clone</span> <span class="s">https://github.com/inematds/inema-motion-lab</span>
+<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/arckhe-motion-lab</span>
 <span class="k">cd</span> inema-motion-lab</pre>
   </div></div>
 
@@ -522,7 +521,7 @@ abrir pecas/dia-noite/index.html</pre></div>
   <div class="step"><div class="b">3</div><div>
     <h3>Ponla en tu sitio</h3>
     <p>Cada pieza ocupa toda la pantalla de su propio archivo. La forma más simple es incrustarla en un <code>&lt;iframe&gt;</code>; para integrarla de verdad, copia el HTML, el CSS y el JS de la pieza a tu página y cambia textos y enlaces.</p>
-<pre>&lt;iframe src=<span class="s">"pecas/bento-glide/index.html"</span> title=<span class="s">"Lo que hay en INEMA.CLUB"</span>
+<pre>&lt;iframe src=<span class="s">"pecas/bento-glide/index.html"</span> title=<span class="s">"Lo que hay en ARCKHÉ AI"</span>
         style=<span class="s">"width:100%;aspect-ratio:16/9;border:0"</span> loading=<span class="s">"lazy"</span>&gt;&lt;/iframe&gt;</pre>
   </div></div>
 
@@ -547,17 +546,17 @@ abrir pecas/dia-noite/index.html</pre></div>
   <span class="chip">Lo que sigue</span>
   <h2>Lo que viene después</h2>
   <p class="sub">El laboratorio está listo para usar. Estas son las siguientes etapas posibles, todavía no realizadas.</p>
-  <div class="phase"><div class="tag">Hecho</div><div class="d"><strong>Plantilla, 20 piezas con Rayos X, pruebas y videos</strong><span>Todo en este repositorio, en PT/EN/ES. La plantilla también entró en la skill de guías de INEMA, así que las siguientes guías ya nacen con ella.</span></div></div>
-  <div class="phase"><div class="tag">Siguiente</div><div class="d"><strong>Piezas en los sitios de INEMA</strong><span>Búsqueda ⌘K en el portal y en buscas, 404 jugable en inema.club, cuadrícula bento en las landings de las guías.</span></div></div>
+  <div class="phase"><div class="tag">Hecho</div><div class="d"><strong>Plantilla, 20 piezas con Rayos X, pruebas y videos</strong><span>Todo en este repositorio, en PT/EN/ES. La plantilla también entró en la skill de guías de ARCKHÉ AI, así que las siguientes guías ya nacen con ella.</span></div></div>
+  <div class="phase"><div class="tag">Siguiente</div><div class="d"><strong>Piezas en los sitios de ARCKHÉ AI</strong><span>Búsqueda ⌘K en el portal y en buscas, 404 jugable en arckhe, cuadrícula bento en las landings de las guías.</span></div></div>
   <div class="phase"><div class="tag">Después</div><div class="d"><strong>Versión vertical de los videos</strong><span>Versión vertical (9:16) de los videos para shorts y las piezas aplicadas en más páginas.</span></div></div>
 </div></section>
 
 <footer>
   <div class="wrap">
     <div class="pill">HTML + CSS + JS</div><div class="pill">Matter.js</div><div class="pill">Playwright + ffmpeg</div>
-    <p style="margin-top:18px">INEMA Motion Lab · código escrito desde cero ·
-      <a href="https://github.com/inematds/inema-motion-lab">inematds/inema-motion-lab</a> ·
-      <a href="https://inema.club">INEMA.CLUB</a></p>
+    <p style="margin-top:18px">ARCKHÉ AI Motion Lab · código escrito desde cero ·
+      <a href="https://github.com/linnoff88-dev/arckhe-motion-lab">linnoff88-dev/inema-motion-lab</a> ·
+      <a href="https://arckhe">ARCKHÉ AI</a></p>
   </div>
 </footer>
 

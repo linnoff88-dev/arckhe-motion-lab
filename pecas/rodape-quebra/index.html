@@ -1,10 +1,11 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rodapé quebra</title>
-<meta name="description" content="Rodapé que vira jogo de quebrar tijolos: cada tijolo é um link do ecossistema INEMA e cai na bandeja quando quebra.">
+<meta name="description" content="Rodapé que vira jogo de quebrar tijolos: cada tijolo é um link do ecossistema ARCKHÉ AI e cai na bandeja quando quebra.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=JetBrains+Mono:wght@500;700&family=Sora:wght@600;800&display=swap" rel="stylesheet">
@@ -15,7 +16,7 @@
     --linha: #24242a;
     --texto: #f3efe7;
     --texto-2: rgba(243, 239, 231, .6);
-    --ambar: #E2A23B;
+    --ambar: #6C67BD;
   }
   * { box-sizing: border-box; }
   html, body { margin: 0; height: 100%; overflow-x: hidden; background: var(--bg); color: var(--texto); }
@@ -84,7 +85,7 @@
 <body>
 <footer class="rodape" id="rodape">
   <div class="placar">
-    <a class="marca" href="https://inema.club">INEMA<span>.</span>CLUB</a>
+    <a class="marca" href="https://arckhe">ARCKHÉ AI<span>.</span>CLUB</a>
     <div class="info">
       <span class="modo" id="modo">piloto automático</span>
       <span class="vidas" id="vidas" role="img" aria-label="3 vidas"><i></i><i></i><i></i></span>
@@ -97,10 +98,10 @@
     <span class="ajuda" aria-hidden="true"><span class="mouse">mouse ou setas · espaço lança</span><span class="toque">arraste para mover · toque lança</span></span>
   </div>
 
-  <nav class="bandejas" id="bandejas" aria-label="Links do ecossistema INEMA"></nav>
+  <nav class="bandejas" id="bandejas" aria-label="Links do ecossistema ARCKHÉ AI"></nav>
 
   <div class="barra">
-    <p>© 2026 <a href="https://inema.club">INEMA.CLUB</a> · conteúdo aberto e gratuito</p>
+    <p>© 2026 <a href="https://arckhe">ARCKHÉ AI</a> · conteúdo aberto e gratuito</p>
     <p>Os links funcionam mesmo sem jogar</p>
   </div>
 </footer>
@@ -113,8 +114,8 @@ window.MOTION = (() => {
   const api = { off: modo === 'off', xray: modo === 'xray', demo: q.get('demo') === '1' };
   if (!api.xray) return api;
   const css = document.createElement('style');
-  css.textContent = '.xr-box{position:fixed;left:0;top:0;z-index:9998;pointer-events:none;border:1.5px dashed #E2A23B;border-radius:4px}' +
-    '.xr-tag{position:fixed;left:0;top:0;z-index:9999;pointer-events:none;font:500 10px/1.25 "JetBrains Mono",ui-monospace,monospace;color:#0b0b0d;background:#E2A23B;padding:2px 6px;border-radius:3px;white-space:nowrap;max-width:70vw;overflow:hidden;text-overflow:ellipsis}';
+  css.textContent = '.xr-box{position:fixed;left:0;top:0;z-index:9998;pointer-events:none;border:1.5px dashed #6C67BD;border-radius:4px}' +
+    '.xr-tag{position:fixed;left:0;top:0;z-index:9999;pointer-events:none;font:500 10px/1.25 "JetBrains Mono",ui-monospace,monospace;color:#0b0b0d;background:#6C67BD;padding:2px 6px;border-radius:3px;white-space:nowrap;max-width:70vw;overflow:hidden;text-overflow:ellipsis}';
   document.head.appendChild(css);
   const pares = new Map();
   const desenhar = () => {
@@ -155,13 +156,13 @@ window.MOTION = (() => {
   const CACOS = 24, VOO_MS = 900;
   const FESTA_MS = 3000, VOLTA_GAP = 42;
   const OCIOSO_MS = 6000;                 // piloto volta depois de 6 s parado
-  const CORES = ['#E2A23B', '#F2C76E', '#f3efe7', '#C9821F'];   // uma cor por linha, só tons da marca
+  const CORES = ['#6C67BD', '#F2C76E', '#f3efe7', '#C9821F'];   // uma cor por linha, só tons da marca
 
   const GRUPOS = [
-    { nome: 'CURSOS', links: [['Trilhas', 'https://inema.club'], ['Agentes', 'https://inema.club'], ['Vídeos', 'https://inema.club'], ['Guias', 'https://inema.club'], ['Do zero', 'https://inema.club']] },
-    { nome: 'EVENTOS', links: [['Lives', 'https://eventos.inema.pro'], ['Agenda', 'https://eventos.inema.pro'], ['Áreas', 'https://eventos.inema.pro'], ['Gravadas', 'https://eventos.inema.pro'], ['Material', 'https://eventos.inema.pro']] },
-    { nome: 'BUSCAS', links: [['Cursos', 'https://buscas.inema.club'], ['Guias', 'https://buscas.inema.club'], ['Kits', 'https://buscas.inema.club'], ['Projetos', 'https://buscas.inema.club'], ['Temas', 'https://buscas.inema.club']] },
-    { nome: 'CLUBE', links: [['VIP', 'https://inema.vip'], ['PRO', 'https://inema.pro'], ['Notícias', 'https://news.inema.pro'], ['Portal', 'https://inema.club'], ['Eventos', 'https://eventos.inema.pro']] }
+    { nome: 'CURSOS', links: [['Trilhas', 'https://arckhe'], ['Agentes', 'https://arckhe'], ['Vídeos', 'https://arckhe'], ['Guias', 'https://arckhe'], ['Do zero', 'https://arckhe']] },
+    { nome: 'EVENTOS', links: [['Lives', 'https://eventos.arckhe.pro'], ['Agenda', 'https://eventos.arckhe.pro'], ['Áreas', 'https://eventos.arckhe.pro'], ['Gravadas', 'https://eventos.arckhe.pro'], ['Material', 'https://eventos.arckhe.pro']] },
+    { nome: 'BUSCAS', links: [['Cursos', 'https://buscas.arckhe'], ['Guias', 'https://buscas.arckhe'], ['Kits', 'https://buscas.arckhe'], ['Projetos', 'https://buscas.arckhe'], ['Temas', 'https://buscas.arckhe']] },
+    { nome: 'CLUBE', links: [['VIP', 'https://arckhe.vip'], ['PRO', 'https://arckhe.pro'], ['Notícias', 'https://news.arckhe.pro'], ['Portal', 'https://arckhe'], ['Eventos', 'https://eventos.arckhe.pro']] }
   ];
 
   const reduz = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -415,7 +416,7 @@ window.MOTION = (() => {
     const sx = 1 + Math.max(-0.3, Math.min(0.3, raq.sq * 0.04)), sy = 1 - Math.max(-0.3, Math.min(0.3, raq.sq * 0.04));
     ctx.save(); ctx.translate(raq.x, raq.y); ctx.scale(sx, sy);
     ctx.shadowColor = 'rgba(226,162,59,.5)'; ctx.shadowBlur = 10;
-    ctx.fillStyle = '#E2A23B'; retRed(-raq.w / 2, -raq.h / 2, raq.w, raq.h, raq.h / 2); ctx.fill();
+    ctx.fillStyle = '#6C67BD'; retRed(-raq.w / 2, -raq.h / 2, raq.w, raq.h, raq.h / 2); ctx.fill();
     ctx.restore();
     // bola: quadrado arredondado creme com o "i"
     ctx.save(); ctx.translate(bola.x, bola.y);

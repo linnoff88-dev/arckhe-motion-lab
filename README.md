@@ -1,16 +1,16 @@
-# INEMA Motion Lab
+# ARCKHÉ AI Motion Lab
 
-[![INEMA Motion Lab](guia/assets/banner.jpg)](https://inematds.github.io/inema-motion-lab/guia/)
+[![ARCKHÉ AI Motion Lab](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-motion-lab/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## O que é
 
-O INEMA Motion Lab ensina a pedir animações de site para uma IA (Claude, Codex ou outra) e receber algo com acabamento profissional, não um efeito genérico. Ele traz um molde de prompt em três partes (aparência, movimento e regras) e vinte exemplos reais feitos com ele: buscas e menus, rodapés, galerias, botões, uma página 404 jogável, uma tela de carregamento e um botão de tema dia/noite, todos com Raio-X e modo `?motion=off`. Cada peça é um único arquivo HTML que você abre no navegador e cola no seu site, e vem com o prompt que a gerou e um vídeo curto. Serve para quem faz páginas, guias ou cursos e quer movimento sem depender de biblioteca pesada.
+O ARCKHÉ AI Motion Lab ensina a pedir animações de site para uma IA (Claude, Codex ou outra) e receber algo com acabamento profissional, não um efeito genérico. Ele traz um molde de prompt em três partes (aparência, movimento e regras) e vinte exemplos reais feitos com ele: buscas e menus, rodapés, galerias, botões, uma página 404 jogável, uma tela de carregamento e um botão de tema dia/noite, todos com Raio-X e modo `?motion=off`. Cada peça é um único arquivo HTML que você abre no navegador e cola no seu site, e vem com o prompt que a gerou e um vídeo curto. Serve para quem faz páginas, guias ou cursos e quer movimento sem depender de biblioteca pesada.
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo, com as peças ao vivo): **https://inematds.github.io/inema-motion-lab/guia/**
+Guia completo (landing + passo a passo, com as peças ao vivo): **https://linnoff88-dev.github.io/arckhe-motion-lab/guia/**
 
 ## Conteúdo
 
@@ -41,7 +41,7 @@ Cada peça tem `index.html` e `PROMPT.md`, e aceita `?demo=1` (demonstração co
 
 | Peça | Link |
 |---|---|
-| Rodapé INEMA com física | [`pecas/rodape-inema/`](pecas/rodape-inema/index.html) |
+| Rodapé ARCKHÉ AI com física | [`pecas/rodape-arckhe/`](pecas/rodape-arckhe/index.html) |
 | Rodapé cortina | [`pecas/rodape-cortina/`](pecas/rodape-cortina/index.html) |
 | Rodapé flor | [`pecas/rodape-flor/`](pecas/rodape-flor/index.html) |
 | Rodapé mapa | [`pecas/rodape-mapa/`](pecas/rodape-mapa/index.html) |
@@ -75,7 +75,7 @@ Cada peça tem `index.html` e `PROMPT.md`, e aceita `?demo=1` (demonstração co
 ## Uso rápido
 
 ```bash
-git clone https://github.com/inematds/inema-motion-lab && cd inema-motion-lab
+git clone https://github.com/linnoff88-dev/arckhe-motion-lab && cd inema-motion-lab
 python3 -m http.server 8850 --directory . --bind 127.0.0.1
 # abra http://127.0.0.1:8850/pecas/busca-cmdk/   (acrescente ?demo=1 para a demonstração não parar)
 
@@ -86,5 +86,5 @@ node tools/gravar-videos.cjs 8850
 
 ## Créditos
 
-Prompts e código escritos do zero para o INEMA.
-Conteúdo aberto e gratuito do [INEMA.CLUB](https://inema.club).
+Prompts e código escritos do zero para o ARCKHÉ AI.
+Conteúdo aberto e gratuito do [ARCKHÉ AI](https://arckhe).

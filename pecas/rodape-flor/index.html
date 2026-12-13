@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rodapé flor</title>
@@ -15,7 +16,7 @@
     --linha: #24242a;
     --texto: #f3efe7;
     --texto-2: rgba(243, 239, 231, .62);
-    --ambar: #E2A23B;
+    --ambar: #6C67BD;
     --coral: #E86A4A;
     --ceu: #7cc4e8;
   }
@@ -108,7 +109,7 @@
   <div class="grao" aria-hidden="true"></div>
   <div class="topo">
     <div>
-      <span class="rotulo">Novidades · INEMA.CLUB</span>
+      <span class="rotulo">Novidades · ARCKHÉ AI</span>
       <h2>Plante uma ideia<span class="ponto">.</span></h2>
       <p class="sub">Cada letra que você digita faz nascer uma flor. Receba os cursos novos e as próximas lives no seu e-mail, de graça.</p>
       <form id="form" novalidate>
@@ -126,10 +127,10 @@
       </form>
       <p class="aviso" id="aviso" aria-live="polite"></p>
     </div>
-    <nav class="links" aria-label="Ecossistema INEMA">
-      <div><h3>Aprender</h3><ul><li><a href="https://inema.club">Cursos</a></li><li><a href="https://buscas.inema.club">Buscas</a></li><li><a href="https://inema.club">Guias</a></li></ul></div>
-      <div><h3>Ao vivo</h3><ul><li><a href="https://eventos.inema.pro">Lives</a></li><li><a href="https://eventos.inema.pro">Áreas</a></li><li><a href="https://news.inema.pro">Notícias</a></li></ul></div>
-      <div><h3>Junto</h3><ul><li><a href="https://inema.vip">VIP</a></li><li><a href="https://inema.pro">PRO</a></li><li><a href="https://inema.club">Kits</a></li></ul></div>
+    <nav class="links" aria-label="Ecossistema ARCKHÉ AI">
+      <div><h3>Aprender</h3><ul><li><a href="https://arckhe">Cursos</a></li><li><a href="https://buscas.arckhe">Buscas</a></li><li><a href="https://arckhe">Guias</a></li></ul></div>
+      <div><h3>Ao vivo</h3><ul><li><a href="https://eventos.arckhe.pro">Lives</a></li><li><a href="https://eventos.arckhe.pro">Áreas</a></li><li><a href="https://news.arckhe.pro">Notícias</a></li></ul></div>
+      <div><h3>Junto</h3><ul><li><a href="https://arckhe.vip">VIP</a></li><li><a href="https://arckhe.pro">PRO</a></li><li><a href="https://arckhe">Kits</a></li></ul></div>
     </nav>
   </div>
 
@@ -143,7 +144,7 @@
   </div>
 
   <div class="barra">
-    <p>© 2026 <a href="https://inema.club">INEMA.CLUB</a> · conteúdo aberto e gratuito</p>
+    <p>© 2026 <a href="https://arckhe">ARCKHÉ AI</a> · conteúdo aberto e gratuito</p>
     <p>Feito para aprender junto</p>
   </div>
 
@@ -160,8 +161,8 @@ window.MOTION = (() => {
   const api = { off: modo === 'off', xray: modo === 'xray', demo: q.get('demo') === '1' };
   if (!api.xray) return api;
   const css = document.createElement('style');
-  css.textContent = '.xr-box{position:fixed;left:0;top:0;z-index:9998;pointer-events:none;border:1.5px dashed #E2A23B;border-radius:4px}' +
-    '.xr-tag{position:fixed;left:0;top:0;z-index:9999;pointer-events:none;font:500 10px/1.25 "JetBrains Mono",ui-monospace,monospace;color:#0b0b0d;background:#E2A23B;padding:2px 6px;border-radius:3px;white-space:nowrap;max-width:70vw;overflow:hidden;text-overflow:ellipsis}';
+  css.textContent = '.xr-box{position:fixed;left:0;top:0;z-index:9998;pointer-events:none;border:1.5px dashed #6C67BD;border-radius:4px}' +
+    '.xr-tag{position:fixed;left:0;top:0;z-index:9999;pointer-events:none;font:500 10px/1.25 "JetBrains Mono",ui-monospace,monospace;color:#0b0b0d;background:#6C67BD;padding:2px 6px;border-radius:3px;white-space:nowrap;max-width:70vw;overflow:hidden;text-overflow:ellipsis}';
   document.head.appendChild(css);
   const pares = new Map();
   const desenhar = () => {
@@ -204,7 +205,7 @@ window.MOTION = (() => {
   };
   const ALCANCE = 140;          // px: queda gaussiana do empurrão do ponteiro
   const TECLA_MS = 110;         // fantasma digita a cada 110 ms
-  const DEMO_EMAIL = 'voce@inema.club';
+  const DEMO_EMAIL = 'voce@arckhe';
   const FESTA_MS = 4000, APAGA_MS = 60;
 
   const reduz = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -244,13 +245,13 @@ window.MOTION = (() => {
     let pet = '', mio = '';
     if (esp === 'margarida') {
       for (let k = 0; k < 11; k++) pet += `<ellipse cx="0" cy="${-r * 0.95}" rx="${r * 0.32}" ry="${r * 0.82}" fill="#f3efe7" transform="rotate(${k * 360 / 11})"/>`;
-      mio = `<circle r="${r * 0.48}" fill="#E2A23B"/><circle r="${r * 0.48}" fill="none" stroke="#C9821F" stroke-width="1.5" stroke-dasharray="1.5 2.5"/>`;
+      mio = `<circle r="${r * 0.48}" fill="#6C67BD"/><circle r="${r * 0.48}" fill="none" stroke="#C9821F" stroke-width="1.5" stroke-dasharray="1.5 2.5"/>`;
     } else if (esp === 'tulipa') {
       pet = `<path d="M${-r} ${-r * 0.2} Q${-r * 1.05} ${-r * 1.6} ${-r * 0.4} ${-r * 1.75} L0 ${-r * 1.05} L${r * 0.4} ${-r * 1.75} Q${r * 1.05} ${-r * 1.6} ${r} ${-r * 0.2} Q0 ${r * 0.75} ${-r} ${-r * 0.2}Z" fill="#E86A4A"/>` +
             `<path d="M${-r * 0.35} ${-r * 0.1} Q0 ${-r * 1.9} ${r * 0.35} ${-r * 0.1}Z" fill="#c4502f"/>`;
       mio = `<ellipse cx="0" cy="${-r * 0.5}" rx="${r * 0.45}" ry="${r * 0.8}" fill="#E86A4A"/>`;
     } else if (esp === 'papoula') {
-      for (let k = 0; k < 5; k++) pet += `<circle cx="0" cy="${-r * 0.62}" r="${r * 0.68}" fill="${k % 2 ? '#E2A23B' : '#F2C76E'}" transform="rotate(${k * 72})"/>`;
+      for (let k = 0; k < 5; k++) pet += `<circle cx="0" cy="${-r * 0.62}" r="${r * 0.68}" fill="${k % 2 ? '#6C67BD' : '#F2C76E'}" transform="rotate(${k * 72})"/>`;
       mio = `<circle r="${r * 0.32}" fill="#1e1510"/>` + [0, 1, 2, 3, 4, 5].map(k => `<circle cx="${Math.cos(k * 1.047) * r * 0.42}" cy="${Math.sin(k * 1.047) * r * 0.42}" r="1.4" fill="#1e1510"/>`).join('');
     } else if (esp === 'campanula') {
       pet = `<path d="M${-r * 0.2} 0 Q${-r * 0.9} ${r * 0.2} ${-r * 0.85} ${r * 1.15} L${-r * 0.55} ${r * 0.98} L${-r * 0.3} ${r * 1.25} L0 ${r * 1.02} L${r * 0.3} ${r * 1.25} L${r * 0.55} ${r * 0.98} L${r * 0.85} ${r * 1.15} Q${r * 0.9} ${r * 0.2} ${r * 0.2} 0Z" fill="#7cc4e8"/>` +
@@ -258,7 +259,7 @@ window.MOTION = (() => {
       mio = `<circle r="${r * 0.22}" fill="#4f9cc4"/>`;
     } else {
       for (let k = 0; k < 10; k++) pet += `<circle cx="${Math.cos(k * 0.628) * r * 0.78}" cy="${Math.sin(k * 0.628) * r * 0.78}" r="${r * 0.34}" fill="#F2C76E"/>`;
-      for (let k = 0; k < 6; k++) pet += `<circle cx="${Math.cos(k * 1.047 + .5) * r * 0.42}" cy="${Math.sin(k * 1.047 + .5) * r * 0.42}" r="${r * 0.3}" fill="#E2A23B"/>`;
+      for (let k = 0; k < 6; k++) pet += `<circle cx="${Math.cos(k * 1.047 + .5) * r * 0.42}" cy="${Math.sin(k * 1.047 + .5) * r * 0.42}" r="${r * 0.3}" fill="#6C67BD"/>`;
       mio = `<circle r="${r * 0.3}" fill="#C9821F"/>`;
     }
     return { pet, mio };
@@ -343,7 +344,7 @@ window.MOTION = (() => {
   let festa = null;   // { ini }
   const soltos = [];
   function soltarPetalas() {
-    const cores = ['#f3efe7', '#E86A4A', '#F2C76E', '#7cc4e8', '#E2A23B'];
+    const cores = ['#f3efe7', '#E86A4A', '#F2C76E', '#7cc4e8', '#6C67BD'];
     for (let k = 0; k < 16; k++) {
       const el = document.createElementNS(NS, 'ellipse');
       el.setAttribute('rx', 3.2); el.setAttribute('ry', 6); el.setAttribute('fill', cores[k % 5]);
@@ -354,7 +355,7 @@ window.MOTION = (() => {
     }
     for (let k = 0; k < 3; k++) {
       const el = document.createElementNS(NS, 'g');
-      el.innerHTML = `<g class="asa"><path d="M0 0 Q-9 -12 -12 -2 Q-8 4 0 0Z" fill="#E2A23B"/><path d="M0 0 Q9 -12 12 -2 Q8 4 0 0Z" fill="#F2C76E"/></g><rect x="-1" y="-6" width="2" height="9" rx="1" fill="#1e1510"/>`;
+      el.innerHTML = `<g class="asa"><path d="M0 0 Q-9 -12 -12 -2 Q-8 4 0 0Z" fill="#6C67BD"/><path d="M0 0 Q9 -12 12 -2 Q8 4 0 0Z" fill="#F2C76E"/></g><rect x="-1" y="-6" width="2" height="9" rx="1" fill="#1e1510"/>`;
       el.setAttribute('data-xray', 'borboleta · bate asas (scaleX) e sobe em zigue-zague'); el.setAttribute('data-xray-tool', 'code');
       gSoltos.appendChild(el);
       soltos.push({ el, asa: el.querySelector('.asa'), tipo: 'b', x: W * (0.2 + 0.3 * k), y: chao - 20, vx: 25, vy: -45, fase: k * 2, vida: 0, dur: 3000 });
