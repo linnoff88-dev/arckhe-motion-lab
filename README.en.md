@@ -75,7 +75,7 @@ Each piece has `index.html` and `PROMPT.md`, and accepts `?demo=1` (continuous d
 ## Quick start
 
 ```bash
-git clone https://github.com/linnoff88-dev/arckhe-motion-lab && cd inema-motion-lab
+git clone https://github.com/linnoff88-dev/arckhe-motion-lab && cd arckhe-motion-lab
 python3 -m http.server 8850 --directory . --bind 127.0.0.1
 # open http://127.0.0.1:8850/pecas/busca-cmdk/   (add ?demo=1 so the demo never stops)
 

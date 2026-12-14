@@ -75,7 +75,7 @@ Cada pieza tiene `index.html` y `PROMPT.md`, y acepta `?demo=1` (demostración c
 ## Uso rápido
 
 ```bash
-git clone https://github.com/linnoff88-dev/arckhe-motion-lab && cd inema-motion-lab
+git clone https://github.com/linnoff88-dev/arckhe-motion-lab && cd arckhe-motion-lab
 python3 -m http.server 8850 --directory . --bind 127.0.0.1
 # abre http://127.0.0.1:8850/pecas/busca-cmdk/   (agrega ?demo=1 para que la demostración no se detenga)
 
